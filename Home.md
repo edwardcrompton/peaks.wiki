@@ -1,3 +1,11 @@
+Service Worker
+--------------
+
+The service worker wasn't working on github pages - it seemed to not load from
+the cache when offline. I think this was because the app was in a subfolder.
+I've since deployed to Heroku and the page seems to work correctly offline. Try
+on a phone using airplane mode.
+
 Ideas for further development
 -----------------------------
 
